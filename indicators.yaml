@@ -1,0 +1,87 @@
+# What the tracker follows. Edit this file to add or remove anything;
+# the next daily run picks it up (new items get their full history on the first run).
+#
+# Each item:
+#   id        short unique name, letters/numbers/underscores (used in the data file)
+#   name      what the dashboard shows
+#   category  which dashboard section it goes in (must be one of `categories` below)
+#   source    yahoo | fred | gscpi
+#   symbol    for yahoo: the ticker as shown on finance.yahoo.com (AAPL, EURUSD=X, BTC-USD, CL=F)
+#   series    for fred: the series ID from the page URL on fred.stlouisfed.org (e.g. DGS10)
+#   transform optional, fred only: "yoy" = % change from a year earlier (good for CPI, money supply)
+#   unit      "$", "%", or a word shown after the number (index, $/gal, ratio, EUR, DKK...).
+#             For a stock outside the US, use its currency code (Yahoo shows it on the quote page).
+#   decimals  optional, how many decimals to show (default 2)
+#   good_when optional: up | down. Colors the change green/red. Leave out to keep it gray.
+
+start: "2016-01-01"   # how far back to load history for a new item
+
+categories:
+  - Markets
+  - Stocks
+  - Logistics stocks
+  - Commodities
+  - Currencies & crypto
+  - Money & rates
+  - Supply chain
+
+indicators:
+  # --- Markets -------------------------------------------------------------
+  - {id: sp500,   name: "S&P 500",            category: Markets, source: yahoo, symbol: "^GSPC", unit: index, decimals: 0, good_when: up}
+  - {id: nasdaq,  name: "Nasdaq Composite",   category: Markets, source: yahoo, symbol: "^IXIC", unit: index, decimals: 0, good_when: up}
+  - {id: stoxx50, name: "Euro Stoxx 50",      category: Markets, source: yahoo, symbol: "^STOXX50E", unit: index, decimals: 0, good_when: up}
+  - {id: vix,     name: "VIX (fear gauge)",   category: Markets, source: yahoo, symbol: "^VIX", unit: index, good_when: down}
+
+  # --- Stocks: largest US companies (a starting list, swap in your own) -----
+  - {id: aapl,  name: "Apple",              category: Stocks, source: yahoo, symbol: AAPL,  unit: "$", good_when: up}
+  - {id: msft,  name: "Microsoft",          category: Stocks, source: yahoo, symbol: MSFT,  unit: "$", good_when: up}
+  - {id: nvda,  name: "Nvidia",             category: Stocks, source: yahoo, symbol: NVDA,  unit: "$", good_when: up}
+  - {id: amzn,  name: "Amazon",             category: Stocks, source: yahoo, symbol: AMZN,  unit: "$", good_when: up}
+  - {id: googl, name: "Alphabet (Google)",  category: Stocks, source: yahoo, symbol: GOOGL, unit: "$", good_when: up}
+  - {id: meta,  name: "Meta",               category: Stocks, source: yahoo, symbol: META,  unit: "$", good_when: up}
+  - {id: tsla,  name: "Tesla",              category: Stocks, source: yahoo, symbol: TSLA,  unit: "$", good_when: up}
+  - {id: brkb,  name: "Berkshire Hathaway", category: Stocks, source: yahoo, symbol: BRK-B, unit: "$", good_when: up}
+
+  # --- Logistics stocks: shipping, parcel, rail and freight forwarding -----
+  - {id: ups,    name: "UPS",                 category: "Logistics stocks", source: yahoo, symbol: UPS,  unit: "$", good_when: up}
+  - {id: fdx,    name: "FedEx",               category: "Logistics stocks", source: yahoo, symbol: FDX,  unit: "$", good_when: up}
+  - {id: unp,    name: "Union Pacific (rail)", category: "Logistics stocks", source: yahoo, symbol: UNP, unit: "$", good_when: up}
+  - {id: expd,   name: "Expeditors (freight forwarding)", category: "Logistics stocks", source: yahoo, symbol: EXPD, unit: "$", good_when: up}
+  - {id: chrw,   name: "C.H. Robinson (trucking brokerage)", category: "Logistics stocks", source: yahoo, symbol: CHRW, unit: "$", good_when: up}
+  - {id: maersk, name: "Maersk (container shipping)", category: "Logistics stocks", source: yahoo, symbol: MAERSK-B.CO, unit: DKK, decimals: 0, good_when: up}
+  - {id: dhl,    name: "DHL Group",           category: "Logistics stocks", source: yahoo, symbol: DHL.DE, unit: EUR, good_when: up}
+  - {id: iyt,    name: "US transport stocks (IYT ETF)", category: "Logistics stocks", source: yahoo, symbol: IYT, unit: "$", good_when: up}
+
+  # --- Commodities ---------------------------------------------------------
+  - {id: wti,     name: "Crude oil (WTI)",    category: Commodities, source: yahoo, symbol: "CL=F", unit: "$"}
+  - {id: brent,   name: "Crude oil (Brent)",  category: Commodities, source: yahoo, symbol: "BZ=F", unit: "$"}
+  - {id: natgas,  name: "Natural gas",        category: Commodities, source: yahoo, symbol: "NG=F", unit: "$"}
+  - {id: gold,    name: "Gold",               category: Commodities, source: yahoo, symbol: "GC=F", unit: "$", decimals: 0}
+  - {id: copper,  name: "Copper",             category: Commodities, source: yahoo, symbol: "HG=F", unit: "$"}
+
+  # --- Currencies & crypto -------------------------------------------------
+  - {id: eurusd,  name: "EUR / USD",          category: "Currencies & crypto", source: yahoo, symbol: "EURUSD=X", unit: rate, decimals: 4}
+  - {id: gbpusd,  name: "GBP / USD",          category: "Currencies & crypto", source: yahoo, symbol: "GBPUSD=X", unit: rate, decimals: 4}
+  - {id: usdjpy,  name: "USD / JPY",          category: "Currencies & crypto", source: yahoo, symbol: "JPY=X", unit: rate}
+  - {id: dollar,  name: "US dollar index (broad)", category: "Currencies & crypto", source: fred, series: DTWEXBGS, unit: index}
+  - {id: btc,     name: "Bitcoin",            category: "Currencies & crypto", source: yahoo, symbol: "BTC-USD", unit: "$", decimals: 0}
+  - {id: eth,     name: "Ethereum",           category: "Currencies & crypto", source: yahoo, symbol: "ETH-USD", unit: "$", decimals: 0}
+
+  # --- Money & rates -------------------------------------------------------
+  - {id: fedfunds,  name: "Fed funds rate",         category: "Money & rates", source: fred, series: DFF, unit: "%"}
+  - {id: ust2y,     name: "US 2-year Treasury",     category: "Money & rates", source: fred, series: DGS2, unit: "%"}
+  - {id: ust10y,    name: "US 10-year Treasury",    category: "Money & rates", source: fred, series: DGS10, unit: "%"}
+  - {id: curve,     name: "Yield curve (10y − 2y)", category: "Money & rates", source: fred, series: T10Y2Y, unit: "%"}
+  - {id: hyspread,  name: "High-yield credit spread", category: "Money & rates", source: fred, series: BAMLH0A0HYM2, unit: "%", good_when: down}
+  - {id: cpi,       name: "US inflation (CPI, y/y)",  category: "Money & rates", source: fred, series: CPIAUCSL, transform: yoy, unit: "%", decimals: 1}
+  - {id: m2,        name: "US money supply (M2, y/y)", category: "Money & rates", source: fred, series: M2SL, transform: yoy, unit: "%", decimals: 1}
+  - {id: unemp,     name: "US unemployment",        category: "Money & rates", source: fred, series: UNRATE, unit: "%", decimals: 1, good_when: down}
+
+  # --- Supply chain --------------------------------------------------------
+  - {id: gscpi,     name: "Global supply chain pressure (NY Fed)", category: "Supply chain", source: gscpi, unit: "std devs", good_when: down}
+  - {id: bdry,      name: "Dry bulk shipping rates (BDRY ETF)", category: "Supply chain", source: yahoo, symbol: BDRY, unit: "$"}
+  - {id: diesel,    name: "US diesel price",        category: "Supply chain", source: fred, series: GASDESW, unit: "$/gal", decimals: 3}
+  - {id: freight,   name: "US freight transport index", category: "Supply chain", source: fred, series: TSIFRGHT, unit: index, decimals: 1}
+  - {id: invsales,  name: "Inventories / sales ratio", category: "Supply chain", source: fred, series: ISRATIO, unit: ratio}
+  - {id: ppi,       name: "Producer prices (y/y)",  category: "Supply chain", source: fred, series: PPIACO, transform: yoy, unit: "%", decimals: 1}
+  - {id: importpx,  name: "Import prices (y/y)",    category: "Supply chain", source: fred, series: IR, transform: yoy, unit: "%", decimals: 1}
