@@ -1,90 +1,90 @@
 {
-  "updated_at": "2026-12-21T01:34:15Z",
+  "updated_at": "2026-12-22T03:24:48Z",
   "indicators": {
     "sp500": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "nasdaq": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "stoxx50": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "vix": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 277
+      "last_date": "2026-12-21",
+      "rows_fetched": 278
     },
     "aapl": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "msft": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "nvda": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "amzn": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "googl": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "meta": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "tsla": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "brkb": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "ups": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "fdx": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "unp": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "expd": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "chrw": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "maersk": {
       "ok": true,
@@ -98,94 +98,103 @@
     },
     "iyt": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "wti": {
       "ok": true,
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-21",
       "rows_fetched": 275
     },
     "brent": {
       "ok": true,
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-21",
       "rows_fetched": 275
     },
     "natgas": {
       "ok": true,
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-21",
       "rows_fetched": 275
     },
     "gold": {
       "ok": true,
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-21",
       "rows_fetched": 275
     },
     "copper": {
       "ok": true,
-      "last_date": "2026-12-20",
+      "last_date": "2026-12-21",
       "rows_fetched": 275
     },
     "eurusd": {
       "ok": true,
-      "last_date": "2026-12-21",
-      "rows_fetched": 284
+      "last_date": "2026-12-22",
+      "rows_fetched": 285
     },
     "gbpusd": {
       "ok": true,
-      "last_date": "2026-12-21",
-      "rows_fetched": 284
+      "last_date": "2026-12-22",
+      "rows_fetched": 285
     },
     "usdjpy": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 283
+      "last_date": "2026-12-22",
+      "rows_fetched": 285
     },
     "dollar": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2025-11-16"
+      "ok": true,
+      "last_date": "2026-12-18",
+      "rows_fetched": 273
     },
     "btc": {
       "ok": true,
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "rows_fetched": 400
     },
     "eth": {
       "ok": true,
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "rows_fetched": 400
     },
     "fedfunds": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2025-11-16"
+      "ok": true,
+      "last_date": "2026-12-18",
+      "rows_fetched": 397
     },
     "ust2y": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2025-11-16"
+      "ok": true,
+      "last_date": "2026-12-18",
+      "rows_fetched": 273
     },
     "ust10y": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2025-11-16"
+      "ok": true,
+      "last_date": "2026-12-18",
+      "rows_fetched": 273
     },
     "curve": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2025-11-16"
+      "ok": true,
+      "last_date": "2026-12-21",
+      "rows_fetched": 274
     },
     "hyspread": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2025-11-16"
+      "ok": true,
+      "last_date": "2026-12-18",
+      "rows_fetched": 287
     },
     "cpi": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2025-11-16&transformation=pc1"
+      "ok": true,
+      "last_date": "2026-11-01",
+      "rows_fetched": 12
     },
     "m2": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL&cosd=2025-11-16&transformation=pc1"
+      "ok": true,
+      "last_date": "2026-10-01",
+      "rows_fetched": 12
     },
     "unemp": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2025-11-16"
+      "ok": true,
+      "last_date": "2026-11-01",
+      "rows_fetched": 13
     },
     "gscpi": {
       "ok": true,
@@ -194,28 +203,33 @@
     },
     "bdry": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 274
+      "last_date": "2026-12-21",
+      "rows_fetched": 275
     },
     "diesel": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASDESW&cosd=2025-11-16"
+      "ok": true,
+      "last_date": "2026-12-14",
+      "rows_fetched": 57
     },
     "freight": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=TSIFRGHT&cosd=2025-11-16"
+      "ok": true,
+      "last_date": "2026-09-01",
+      "rows_fetched": 11
     },
     "invsales": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ISRATIO&cosd=2025-11-16"
+      "ok": true,
+      "last_date": "2026-10-01",
+      "rows_fetched": 12
     },
     "ppi": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPIACO&cosd=2025-11-16&transformation=pc1"
+      "ok": true,
+      "last_date": "2026-11-01",
+      "rows_fetched": 13
     },
     "importpx": {
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR&cosd=2025-11-16&transformation=pc1"
+      "ok": true,
+      "last_date": "2026-11-01",
+      "rows_fetched": 12
     }
   }
 }
