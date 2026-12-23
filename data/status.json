@@ -1,184 +1,184 @@
 {
-  "updated_at": "2026-12-22T03:24:48Z",
+  "updated_at": "2026-12-23T02:39:58Z",
   "indicators": {
     "sp500": {
       "ok": true,
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "rows_fetched": 275
     },
     "nasdaq": {
       "ok": true,
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "rows_fetched": 275
     },
     "stoxx50": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "vix": {
       "ok": true,
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "rows_fetched": 278
     },
     "aapl": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "msft": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "nvda": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "amzn": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "googl": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "meta": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "tsla": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "brkb": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "ups": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "fdx": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "unp": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "expd": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "chrw": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "maersk": {
       "ok": true,
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-21",
       "rows_fetched": 272
     },
     "dhl": {
       "ok": true,
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-21",
       "rows_fetched": 277
     },
     "iyt": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "wti": {
       "ok": true,
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "rows_fetched": 275
     },
     "brent": {
       "ok": true,
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "rows_fetched": 275
     },
     "natgas": {
       "ok": true,
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "rows_fetched": 275
     },
     "gold": {
       "ok": true,
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "rows_fetched": 275
     },
     "copper": {
       "ok": true,
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "rows_fetched": 275
     },
     "eurusd": {
       "ok": true,
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "rows_fetched": 285
     },
     "gbpusd": {
       "ok": true,
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "rows_fetched": 285
     },
     "usdjpy": {
       "ok": true,
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "rows_fetched": 285
     },
     "dollar": {
       "ok": true,
       "last_date": "2026-12-18",
-      "rows_fetched": 273
+      "rows_fetched": 272
     },
     "btc": {
       "ok": true,
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "rows_fetched": 400
     },
     "eth": {
       "ok": true,
-      "last_date": "2026-12-22",
+      "last_date": "2026-12-23",
       "rows_fetched": 400
     },
     "fedfunds": {
       "ok": true,
-      "last_date": "2026-12-18",
-      "rows_fetched": 397
+      "last_date": "2026-12-21",
+      "rows_fetched": 399
     },
     "ust2y": {
       "ok": true,
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-21",
       "rows_fetched": 273
     },
     "ust10y": {
       "ok": true,
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-21",
       "rows_fetched": 273
     },
     "curve": {
       "ok": true,
-      "last_date": "2026-12-21",
+      "last_date": "2026-12-22",
       "rows_fetched": 274
     },
     "hyspread": {
       "ok": true,
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-21",
       "rows_fetched": 287
     },
     "cpi": {
@@ -188,8 +188,8 @@
     },
     "m2": {
       "ok": true,
-      "last_date": "2026-10-01",
-      "rows_fetched": 12
+      "last_date": "2026-11-01",
+      "rows_fetched": 13
     },
     "unemp": {
       "ok": true,
@@ -204,11 +204,11 @@
     "bdry": {
       "ok": true,
       "last_date": "2026-12-21",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "diesel": {
       "ok": true,
-      "last_date": "2026-12-14",
+      "last_date": "2026-12-21",
       "rows_fetched": 57
     },
     "freight": {
