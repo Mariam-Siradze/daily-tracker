@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:44:36Z",
+  "updated_at": "2026-12-28T02:15:36Z",
   "indicators": {
     "sp500": {
       "ok": true,
@@ -103,43 +103,43 @@
     },
     "wti": {
       "ok": true,
-      "last_date": "2026-12-24",
-      "rows_fetched": 273
+      "last_date": "2026-12-27",
+      "rows_fetched": 274
     },
     "brent": {
       "ok": true,
-      "last_date": "2026-12-24",
-      "rows_fetched": 273
+      "last_date": "2026-12-27",
+      "rows_fetched": 274
     },
     "natgas": {
       "ok": true,
-      "last_date": "2026-12-24",
-      "rows_fetched": 273
+      "last_date": "2026-12-27",
+      "rows_fetched": 274
     },
     "gold": {
       "ok": true,
-      "last_date": "2026-12-24",
-      "rows_fetched": 273
+      "last_date": "2026-12-27",
+      "rows_fetched": 274
     },
     "copper": {
       "ok": true,
-      "last_date": "2026-12-24",
-      "rows_fetched": 273
+      "last_date": "2026-12-27",
+      "rows_fetched": 274
     },
     "eurusd": {
       "ok": true,
-      "last_date": "2026-12-24",
-      "rows_fetched": 282
+      "last_date": "2026-12-28",
+      "rows_fetched": 283
     },
     "gbpusd": {
       "ok": true,
-      "last_date": "2026-12-26",
+      "last_date": "2026-12-28",
       "rows_fetched": 283
     },
     "usdjpy": {
       "ok": true,
-      "last_date": "2026-12-24",
-      "rows_fetched": 282
+      "last_date": "2026-12-28",
+      "rows_fetched": 283
     },
     "dollar": {
       "ok": true,
@@ -148,18 +148,18 @@
     },
     "btc": {
       "ok": true,
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-28",
       "rows_fetched": 400
     },
     "eth": {
       "ok": true,
-      "last_date": "2026-12-27",
+      "last_date": "2026-12-28",
       "rows_fetched": 400
     },
     "fedfunds": {
       "ok": true,
       "last_date": "2026-12-22",
-      "rows_fetched": 396
+      "rows_fetched": 395
     },
     "ust2y": {
       "ok": true,
