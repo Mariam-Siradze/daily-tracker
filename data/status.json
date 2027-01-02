@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:57:55Z",
+  "updated_at": "2027-01-02T02:47:19Z",
   "indicators": {
     "sp500": {
       "ok": true,
@@ -14,7 +14,7 @@
     "stoxx50": {
       "ok": true,
       "last_date": "2026-12-31",
-      "rows_fetched": 273
+      "rows_fetched": 272
     },
     "vix": {
       "ok": true,
@@ -27,8 +27,9 @@
       "rows_fetched": 274
     },
     "msft": {
-      "ok": false,
-      "error": "no data for symbol MSFT"
+      "ok": true,
+      "last_date": "2026-12-31",
+      "rows_fetched": 274
     },
     "nvda": {
       "ok": true,
@@ -88,12 +89,12 @@
     "maersk": {
       "ok": true,
       "last_date": "2026-12-30",
-      "rows_fetched": 270
+      "rows_fetched": 269
     },
     "dhl": {
       "ok": true,
       "last_date": "2026-12-30",
-      "rows_fetched": 275
+      "rows_fetched": 274
     },
     "iyt": {
       "ok": true,
@@ -128,17 +129,17 @@
     "eurusd": {
       "ok": true,
       "last_date": "2026-12-31",
-      "rows_fetched": 283
+      "rows_fetched": 282
     },
     "gbpusd": {
       "ok": true,
       "last_date": "2026-12-31",
-      "rows_fetched": 283
+      "rows_fetched": 282
     },
     "usdjpy": {
       "ok": true,
       "last_date": "2026-12-31",
-      "rows_fetched": 283
+      "rows_fetched": 282
     },
     "dollar": {
       "ok": true,
@@ -147,18 +148,18 @@
     },
     "btc": {
       "ok": true,
-      "last_date": "2027-01-01",
+      "last_date": "2027-01-02",
       "rows_fetched": 400
     },
     "eth": {
       "ok": true,
-      "last_date": "2027-01-01",
+      "last_date": "2027-01-02",
       "rows_fetched": 400
     },
     "fedfunds": {
       "ok": true,
       "last_date": "2026-12-30",
-      "rows_fetched": 399
+      "rows_fetched": 398
     },
     "ust2y": {
       "ok": true,
@@ -178,7 +179,7 @@
     "hyspread": {
       "ok": true,
       "last_date": "2026-12-30",
-      "rows_fetched": 286
+      "rows_fetched": 285
     },
     "cpi": {
       "ok": true,
